@@ -10,4 +10,4 @@ put to work: governed, auditable, measurable.
 
 📚 Studying toward an **MSc in Artificial Intelligence** (Udacity / Woolf).
 
-🔗 [LinkedIn](https://www.linkedin.com/in/REPLACE-WITH-YOUR-HANDLE)
+🔗 [LinkedIn](https://www.linkedin.com/in/burak--kilic)
